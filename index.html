@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- SEO -->
+  <title>K'eni | Administración Integral de Condominios y Desarrollos Habitacionales</title>
+  <meta name="description" content="Administraciones Integrales K'eni — gestión profesional de condominios: administración financiera, mantenimiento, conserjería, jardinería y recursos humanos. México." />
+  <meta name="keywords" content="administración de condominios, administración integral, mantenimiento condominios, conserjería, jardinería, albercas, conjuntos residenciales, México" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="K'eni | Administración Integral de Condominios" />
+  <meta property="og:description" content="Más que administrar inmuebles, administramos confianza. Gestión profesional para condominios y desarrollos habitacionales." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            green:  { 400:'#4CAF7D', 500:'#2E8B57', 600:'#1B5E3B', 700:'#134530', 800:'#0C2E1F', 900:'#08140D' },
+            gold:   { 300:'#E8D5A3', 400:'#D4B86A', 500:'#C9A96E', 600:'#B8924A' },
+          },
+          fontFamily: {
+            sans:    ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            serif:   ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="font-sans overflow-x-hidden">
+
+  <!-- ============================================================
+       PAGE LOADER — Isotipo real K'eni
+  ============================================================ -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo-mark">
+        <img src="imagenes/logo.png" alt="K'eni Logo" width="90" height="90" style="object-fit:contain;filter:drop-shadow(0 0 20px rgba(43,191,160,0.4));" />
+      </div>
+      <div class="loader-brand">
+        <span class="loader-name">ADMINISTRACIONES K'ENI</span>
+        <span class="loader-sub">Soluciones Integrales</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       WHATSAPP FLOTANTE
+  ============================================================ -->
+  <a href="https://wa.me/5215614299587?text=Hola%20K'eni,%20me%20interesa%20solicitar%20una%20propuesta%20para%20mi%20condominio."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="wa-label">Solicitar Propuesta</span>
+  </a>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header id="navbar" class="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-16 md:h-20">
+
+        <a href="#inicio" class="flex items-center gap-3">
+          <div class="nav-logo-mark">
+            <img src="imagenes/logo.png" alt="K'eni Logo" width="42" height="42" style="object-fit:contain;" />
+          </div>
+          <div>
+            <span class="block font-display font-bold nav-brand-name tracking-wider text-sm leading-tight">ADMINISTRACIONES K'ENI</span>
+            <span class="block nav-brand-sub leading-tight" style="font-size:9px;letter-spacing:.14em;font-weight:600;text-transform:uppercase">SOLUCIONES INTEGRALES</span>
+          </div>
+        </a>
+
+        <ul class="hidden lg:flex items-center gap-7">
+          <li><a href="#nosotros"   class="nav-link">Nosotros</a></li>
+          <li><a href="#servicios"  class="nav-link">Servicios</a></li>
+          <li><a href="#metodologia" class="nav-link">Metodología</a></li>
+          <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+          <li><a href="#contacto"   class="nav-link">Contacto</a></li>
+        </ul>
+
+        <div class="flex items-center gap-4">
+          <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20me%20interesa%20solicitar%20una%20propuesta%20para%20mi%20condominio." target="_blank" rel="noopener" class="hidden md:inline-flex btn-nav-cta">Solicitar Propuesta</a>
+          <button id="menu-btn" class="lg:hidden p-2" aria-label="Menú">
+            <div class="ham-line" id="ham1"></div>
+            <div class="ham-line" id="ham2"></div>
+            <div class="ham-line" id="ham3"></div>
+          </button>
+        </div>
+      </nav>
+
+      <div id="mobile-menu" class="mob-menu hidden lg:hidden">
+        <ul class="py-4 flex flex-col">
+          <li><a href="#nosotros"    class="mob-link">Nosotros</a></li>
+          <li><a href="#servicios"   class="mob-link">Servicios</a></li>
+          <li><a href="#metodologia" class="mob-link">Metodología</a></li>
+          <li><a href="#experiencia" class="mob-link">Experiencia</a></li>
+          <li><a href="#contacto"    class="mob-link">Contacto</a></li>
+          <li class="pt-3"><a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20me%20interesa%20solicitar%20una%20propuesta%20para%20mi%20condominio." target="_blank" rel="noopener" class="btn-nav-cta block text-center">Solicitar Propuesta</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION — Light Premium · Centrado · Marca de Agua
+  ============================================================ -->
+  <section id="inicio" class="hero-section">
+
+    <!-- Capas de fondo light -->
+    <div class="hero-bg-light"></div>
+    <div class="hero-bg-radials"></div>
+    <div class="hero-dot-grid" aria-hidden="true"></div>
+
+    <!-- MARCA DE AGUA — Isotipo gigante centrado -->
+    <div class="hero-watermark" aria-hidden="true">
+      <!-- Isotipo K'eni: octágono + 3 formas entrelazadas -->
+      <svg class="wm-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Octágono exterior -->
+        <polygon
+          points="154,18 246,18 328,100 328,300 246,382 154,382 72,300 72,100"
+          stroke="#2BBFA0" stroke-width="5" fill="none" opacity="1"
+          class="wm-oct"
+        />
+        <!-- Forma 1 — superior izquierda -->
+        <path
+          d="M200,95 L270,135 L270,205 L200,200 L150,235 L150,155 Z"
+          stroke="#2BBFA0" stroke-width="4" fill="none" opacity="1"
+          class="wm-shape wm-s1"
+        />
+        <!-- Forma 2 — inferior -->
+        <path
+          d="M200,200 L270,205 L240,290 L200,305 L165,270 L130,210 Z"
+          stroke="#2BBFA0" stroke-width="4" fill="none" opacity="1"
+          class="wm-shape wm-s2"
+        />
+        <!-- Forma 3 — izquierda -->
+        <path
+          d="M200,95 L200,200 L130,210 L100,165 L120,110 L155,80 Z"
+          stroke="#2BBFA0" stroke-width="4" fill="none" opacity="1"
+          class="wm-shape wm-s3"
+        />
+        <!-- Conector interno central -->
+        <circle cx="200" cy="190" r="22" stroke="#2BBFA0" stroke-width="3" fill="none" class="wm-center" opacity="1"/>
+      </svg>
+    </div>
+
+    <!-- Orbs de luz suaves -->
+    <div class="h-orb-light orb-l1" id="orb-g1" aria-hidden="true"></div>
+    <div class="h-orb-light orb-l2" id="orb-g2" aria-hidden="true"></div>
+    <div class="h-orb-light orb-l3" id="orb-g3" aria-hidden="true"></div>
+
+    <!-- Líneas decorativas finas -->
+    <div class="h-deco-line deco-h" aria-hidden="true"></div>
+    <div class="h-deco-line deco-v" aria-hidden="true"></div>
+
+    <!-- Corners premium -->
+    <div class="h-corner corner-tl" aria-hidden="true"></div>
+    <div class="h-corner corner-tr" aria-hidden="true"></div>
+    <div class="h-corner corner-bl" aria-hidden="true"></div>
+    <div class="h-corner corner-br" aria-hidden="true"></div>
+
+    <!-- ======================================================
+         CONTENIDO HERO — Nueva estructura de impacto
+    ====================================================== -->
+    <div class="hero-layout">
+
+      <!-- BLOQUE SUPERIOR: Badge centrado -->
+      <div class="hero-top-block" id="hero-logo-top">
+        <div class="hero-badge" id="hero-badge">
+          <span class="badge-pulse"></span>
+          Administraciones Integrales · México
+        </div>
+      </div>
+
+      <!-- BLOQUE CENTRAL: Título enorme — protagonista visual -->
+      <div class="hero-title-block">
+        <h1 class="hero-title" id="hero-title">
+          Administración<br/>
+          <span class="hero-highlight">Integral</span> para<br/>
+          Condominios
+        </h1>
+        <p class="hero-subtitle" id="hero-sub">
+        
+        </p>
+      </div>
+
+      <!-- BLOQUE CTA: Botones bien separados del título -->
+      <div class="hero-cta-block" id="hero-ctas">
+        <a href="#servicios" class="btn-hero-primary">
+          Conocer Servicios
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20me%20interesa%20un%20diagn%C3%B3stico%20gratuito%20para%20mi%20condominio." target="_blank" rel="noopener" class="btn-hero-secondary">
+          Solicitar Diagnóstico Gratis
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+
+      <!-- BLOQUE TRUST: Una sola línea de credenciales -->
+      <div class="hero-trust-block" id="hero-trust">
+        <div class="trust-item">
+          <svg width="13" height="13" fill="#2BBFA0" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          <span>Gestión Transparente</span>
+        </div>
+        <span class="trust-div">·</span>
+        <div class="trust-item">
+          <svg width="13" height="13" fill="#2BBFA0" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          <span>Respuesta en 24h</span>
+        </div>
+        <span class="trust-div">·</span>
+        <div class="trust-item">
+          <svg width="13" height="13" fill="#2BBFA0" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Equipo Especializado</span>
+        </div>
+        <span class="trust-div">·</span>
+        <div class="trust-item">
+          <svg width="13" height="13" fill="#2BBFA0" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          <span>+200 Viviendas</span>
+        </div>
+      </div>
+
+      <!-- BLOQUE MÉTRICAS: Panel flotante anclado al fondo -->
+      <div class="hero-metrics-block" id="hero-metrics">
+        <div class="hm-item" id="fc1">
+          <div class="hm-val">+200</div>
+          <div class="hm-lbl">Viviendas<br/>en gestión</div>
+        </div>
+        <div class="hm-sep"></div>
+        <div class="hm-item" id="fc2">
+          <div class="hm-val">95%</div>
+          <div class="hm-lbl">Cobro<br/>puntual</div>
+        </div>
+        <div class="hm-sep"></div>
+        <div class="hm-item" id="fc3">
+          <div class="hm-val">&lt;24h</div>
+          <div class="hm-lbl">Respuesta<br/>a reportes</div>
+        </div>
+        <div class="hm-sep"></div>
+        <div class="hm-item">
+          <div class="hm-val">–40%</div>
+          <div class="hm-lbl">Reducción<br/>morosidad</div>
+        </div>
+      </div>
+
+    </div><!-- /hero-layout -->
+
+    <!-- Canvas partículas -->
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="scroll-ind" id="scroll-ind">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NOSOTROS
+  ============================================================ -->
+  <section id="nosotros" class="section-light py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+        <div data-scroll-reveal>
+          <div class="s-tag">Quiénes somos</div>
+          <h2 class="s-title">Más que administrar inmuebles,<br/><span class="text-green-600">administramos confianza.</span></h2>
+          <p class="s-body mt-6">Somos una empresa especializada en la administración integral de condominios, conjuntos residenciales y desarrollos habitacionales. Nuestro enfoque combina experiencia operativa, control financiero, supervisión permanente y atención cercana a residentes y comités de vigilancia.</p>
+          <p class="s-body mt-4">Entendemos que una administración eficiente no solo mantiene en funcionamiento un inmueble: también contribuye a la conservación del patrimonio, la convivencia y la calidad de vida de quienes habitan en él.</p>
+          <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20me%20interesa%20agendar%20un%20diagn%C3%B3stico%20gratuito%20para%20mi%20condominio." target="_blank" rel="noopener" class="btn-primary mt-8 inline-flex">Agendar diagnóstico gratuito</a>
+        </div>
+
+        <!-- Galería visual — edificio + equipo + amenidades -->
+        <div class="nosotros-gallery" data-scroll-reveal>
+          <div class="ng-main">
+            <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Complejo residencial moderno" loading="lazy" />
+            <div class="ng-badge">
+              <svg width="14" height="14" fill="#2BBFA0" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              Comunidades gestionadas
+            </div>
+          </div>
+          <div class="ng-stack">
+            <div class="ng-small">
+              <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=400&h=280&fit=crop" alt="Equipo de administración" loading="lazy" />
+              <span>Nuestro equipo</span>
+            </div>
+            <div class="ng-small">
+              <img src="https://images.pexels.com/photos/261102/pexels-photo-261102.jpeg?auto=compress&cs=tinysrgb&w=400&h=280&fit=crop" alt="Áreas comunes y amenidades" loading="lazy" />
+              <span>Áreas comunes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Differentiators -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5 mb-20" id="diff-grid">
+          <div class="diff-card" data-scroll-reveal>
+            <div class="diff-num">01</div>
+            <h4 class="diff-title">Transparencia total</h4>
+            <p class="diff-desc">Reportes financieros claros cada mes, disponibles para el comité en todo momento.</p>
+          </div>
+          <div class="diff-card" data-scroll-reveal>
+            <div class="diff-num">02</div>
+            <h4 class="diff-title">Control operativo</h4>
+            <p class="diff-desc">Supervisión diaria del personal, proveedores e instalaciones con evidencia fotográfica.</p>
+          </div>
+          <div class="diff-card" data-scroll-reveal>
+            <div class="diff-num">03</div>
+            <h4 class="diff-title">Atención directa</h4>
+            <p class="diff-desc">Canal de comunicación abierto con residentes para reporte y seguimiento de incidencias.</p>
+          </div>
+          <div class="diff-card" data-scroll-reveal>
+            <div class="diff-num">04</div>
+            <h4 class="diff-title">Patrimonio protegido</h4>
+            <p class="diff-desc">Mantenimiento preventivo y correctivo que preserva el valor del inmueble a largo plazo.</p>
+          </div>
+        </div>
+
+      <!-- Filosofía -->
+      <div class="text-center mb-12" data-scroll-reveal>
+        <div class="s-tag">Nuestra filosofía</div>
+        <h3 class="s-title-md">Los valores que guían cada decisión</h3>
+      </div>
+
+      <div class="filosofia-grid" id="filosofia-grid">
+        <div class="filo-card" data-scroll-reveal>
+          <div class="filo-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h4 class="filo-title">Honestidad</h4>
+          <p class="filo-desc">Actuamos con transparencia y claridad en cada decisión.</p>
+        </div>
+        <div class="filo-card" data-scroll-reveal>
+          <div class="filo-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+          </div>
+          <h4 class="filo-title">Responsabilidad</h4>
+          <p class="filo-desc">Administramos recursos que pertenecen a toda una comunidad.</p>
+        </div>
+        <div class="filo-card" data-scroll-reveal>
+          <div class="filo-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+          </div>
+          <h4 class="filo-title">Comunicación</h4>
+          <p class="filo-desc">Promovemos información clara y oportuna para residentes y comités.</p>
+        </div>
+        <div class="filo-card" data-scroll-reveal>
+          <div class="filo-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h4 class="filo-title">Vocación de Servicio</h4>
+          <p class="filo-desc">Trabajamos para resolver necesidades y generar soluciones para cada comunidad.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICIOS
+  ============================================================ -->
+  <section id="servicios" class="section-dark py-20 md:py-28" style="position:relative;overflow:hidden;">
+    <!-- Imagen de fondo con overlay -->
+    <div class="svc-bg-img" aria-hidden="true"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" style="position:relative;z-index:1;">
+
+      <div class="text-center mb-16" data-scroll-reveal>
+        <div class="s-tag-dark">Nuestros servicios</div>
+        <h2 class="s-title-light">Todo lo que tu comunidad necesita,<br/><span class="text-green-400">en una sola gestión</span></h2>
+        <p class="s-sub-light">Una administración profesional cubre cada aspecto de la operación: de lo financiero a lo operativo, del personal a las instalaciones.</p>
+      </div>
+
+      <div class="services-grid" id="services-grid">
+
+        <!-- 1 -->
+        <div class="svc-card svc-featured" data-scroll-reveal>
+          <div class="svc-icon svc-icon-lg">
+            <svg width="30" height="30" fill="none" stroke="white" stroke-width="1.8" viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="svc-title-lg">Administración Integral</h3>
+          <p class="svc-desc-lg">Coordinación general de las actividades operativas, administrativas y de mantenimiento. El núcleo que integra todos los servicios.</p>
+          <ul class="svc-list-lg">
+            <li>Supervisión operativa diaria</li>
+            <li>Atención a residentes</li>
+            <li>Seguimiento de acuerdos de asamblea</li>
+            <li>Gestión documental</li>
+            <li>Coordinación de proveedores</li>
+            <li>Atención de incidencias</li>
+          </ul>
+        </div>
+
+        <!-- 2 -->
+        <div class="svc-card" data-scroll-reveal>
+          <div class="svc-icon">
+            <svg width="24" height="24" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="svc-title">Administración Financiera</h3>
+          <p class="svc-desc">Planeación y control de los recursos económicos del condominio con total transparencia.</p>
+          <ul class="svc-list">
+            <li>Presupuestos anuales</li>
+            <li>Estados financieros</li>
+            <li>Conciliaciones bancarias</li>
+            <li>Control de egresos</li>
+            <li>Cobranza administrativa</li>
+            <li>Fondos de reserva</li>
+          </ul>
+        </div>
+
+        <!-- 3 -->
+        <div class="svc-card" data-scroll-reveal>
+          <div class="svc-icon">
+            <svg width="24" height="24" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="svc-title">Gestión de Recursos Humanos</h3>
+          <p class="svc-desc">Administración y supervisión del personal operativo del condominio.</p>
+          <ul class="svc-list">
+            <li>Reclutamiento</li>
+            <li>Selección</li>
+            <li>Contratación</li>
+            <li>Capacitación</li>
+            <li>Supervisión</li>
+            <li>Evaluaciones de desempeño</li>
+          </ul>
+        </div>
+
+        <!-- 4 -->
+        <div class="svc-card" data-scroll-reveal>
+          <div class="svc-icon">
+            <svg width="24" height="24" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+          </div>
+          <h3 class="svc-title">Conserjería</h3>
+          <p class="svc-desc">Personal capacitado para la atención y apoyo operativo del inmueble.</p>
+          <ul class="svc-list">
+            <li>Control de accesos</li>
+            <li>Atención a residentes</li>
+            <li>Recepción de paquetería</li>
+            <li>Registro de visitantes</li>
+            <li>Bitácoras operativas</li>
+          </ul>
+        </div>
+
+        <!-- 5 -->
+        <div class="svc-card" data-scroll-reveal>
+          <div class="svc-icon">
+            <svg width="24" height="24" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="svc-title">Mantenimiento General</h3>
+          <p class="svc-desc">Conservación preventiva y correctiva de todas las instalaciones del inmueble.</p>
+          <ul class="svc-list">
+            <li>Electricidad</li>
+            <li>Plomería</li>
+            <li>Pintura</li>
+            <li>Herrería</li>
+            <li>Albañilería</li>
+            <li>Impermeabilización</li>
+          </ul>
+        </div>
+
+        <!-- 6 -->
+        <div class="svc-card" data-scroll-reveal>
+          <div class="svc-icon">
+            <svg width="24" height="24" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+          </div>
+          <h3 class="svc-title">Jardinería</h3>
+          <p class="svc-desc">Conservación y mejora de áreas verdes y espacios exteriores del desarrollo.</p>
+          <ul class="svc-list">
+            <li>Poda</li>
+            <li>Fertilización</li>
+            <li>Riego</li>
+            <li>Reposición vegetal</li>
+            <li>Control fitosanitario</li>
+          </ul>
+        </div>
+
+        <!-- 7 -->
+        <div class="svc-card" data-scroll-reveal>
+          <div class="svc-icon">
+            <svg width="24" height="24" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+          </div>
+          <h3 class="svc-title">Albercas y Amenidades</h3>
+          <p class="svc-desc">Mantenimiento especializado de instalaciones recreativas y áreas de uso común.</p>
+          <ul class="svc-list">
+            <li>Limpieza</li>
+            <li>Análisis químico</li>
+            <li>Filtración</li>
+            <li>Equipos de bombeo</li>
+            <li>Supervisión de operación</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       METODOLOGÍA
+  ============================================================ -->
+  <section id="metodologia" class="section-light py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div data-scroll-reveal>
+          <div class="s-tag">Cómo trabajamos</div>
+          <h2 class="s-title">Un método claro que<br/><span class="text-green-600">genera resultados reales</span></h2>
+          <p class="s-body mt-5">No improvisamos. Cada intervención parte de un diagnóstico honesto y sigue un proceso estructurado que garantiza mejoras medibles en la operación de tu comunidad.</p>
+          <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20me%20interesa%20iniciar%20un%20diagn%C3%B3stico%20para%20mi%20condominio." target="_blank" rel="noopener" class="btn-primary mt-8 inline-flex">Iniciar diagnóstico</a>
+
+          <!-- Imagen de equipo trabajando -->
+          <div class="metodo-img-wrap" data-scroll-reveal>
+            <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=700&h=420&fit=crop" alt="Equipo K'eni en reunión de planeación" loading="lazy" />
+            <div class="metodo-img-label">
+              <svg width="16" height="16" fill="#2BBFA0" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+              Diagnóstico y planeación profesional
+            </div>
+          </div>
+        </div>
+
+        <div class="method-steps" id="method-steps">
+          <div class="m-step" data-scroll-reveal>
+            <div class="m-num">01</div>
+            <div class="m-body">
+              <h4 class="m-title">Diagnóstico</h4>
+              <p class="m-desc">Analizamos la situación operativa, financiera y física del inmueble para identificar oportunidades de mejora y puntos críticos de atención.</p>
+            </div>
+          </div>
+          <div class="m-step" data-scroll-reveal>
+            <div class="m-num">02</div>
+            <div class="m-body">
+              <h4 class="m-title">Planeación</h4>
+              <p class="m-desc">Definimos objetivos, prioridades y programas de trabajo concretos, con responsables y fechas de cumplimiento claras.</p>
+            </div>
+          </div>
+          <div class="m-step" data-scroll-reveal>
+            <div class="m-num">03</div>
+            <div class="m-body">
+              <h4 class="m-title">Ejecución</h4>
+              <p class="m-desc">Implementamos las acciones definidas y damos seguimiento continuo a cada proceso, con evidencia y reportes regulares al comité.</p>
+            </div>
+          </div>
+          <div class="m-step" data-scroll-reveal>
+            <div class="m-num">04</div>
+            <div class="m-body">
+              <h4 class="m-title">Evaluación</h4>
+              <p class="m-desc">Medimos resultados contra los objetivos planteados y proponemos mejoras para fortalecer de manera continua la gestión de la comunidad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BENEFICIOS
+  ============================================================ -->
+  <section class="section-dark py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16" data-scroll-reveal>
+        <div class="s-tag-dark">¿Por qué K'eni?</div>
+        <h2 class="s-title-light">Una administración profesional<br/><span class="text-green-400">beneficia a toda la comunidad</span></h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Comités -->
+        <div class="benefit-panel" data-scroll-reveal>
+          <div class="bp-header">
+            <div class="bp-icon">
+              <svg width="22" height="22" fill="none" stroke="#C9A96E" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3 class="bp-title">Para los Comités de Vigilancia</h3>
+          </div>
+          <ul class="bp-list">
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Información financiera clara para tomar mejores decisiones</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Seguimiento puntual de acuerdos de asamblea</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Mayor control operativo y financiero sin invertir tiempo propio</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Supervisión constante de proveedores y personal</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Reducción de riesgo legal y administrativo</li>
+          </ul>
+        </div>
+        <!-- Residentes -->
+        <div class="benefit-panel" data-scroll-reveal>
+          <div class="bp-header">
+            <div class="bp-icon">
+              <svg width="22" height="22" fill="none" stroke="#C9A96E" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3 class="bp-title">Para los Residentes</h3>
+          </div>
+          <ul class="bp-list">
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Mejor atención y respuesta ágil a reportes y solicitudes</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Instalaciones y áreas comunes en mejores condiciones</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Comunicación oportuna sobre lo que sucede en su comunidad</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Mayor orden y calidad en los servicios cotidianos</li>
+            <li><svg width="14" height="14" fill="#4CAF7D" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Confianza en que el patrimonio se administra con responsabilidad</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CASOS DE ÉXITO — Indicadores reales
+  ============================================================ -->
+  <section id="experiencia" class="section-light py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16" data-scroll-reveal>
+        <div class="s-tag">Nuestra experiencia</div>
+        <h2 class="s-title">Nuestro trabajo se refleja en<br/><span class="text-green-600">comunidades mejor organizadas</span></h2>
+        <p class="s-sub">Participamos en la administración y operación de condominios y desarrollos habitacionales mediante modelos de trabajo orientados a la transparencia, la mejora continua y la atención cercana.</p>
+      </div>
+
+      <!-- Banner visual — edificios residenciales -->
+      <div class="experiencia-banner" data-scroll-reveal>
+        <img src="https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg?auto=compress&cs=tinysrgb&w=1400&h=400&fit=crop" alt="Desarrollos habitacionales gestionados por K'eni" loading="lazy" />
+        <div class="eb-overlay">
+          <p class="eb-text">"Cada comunidad que administramos es un compromiso de largo plazo con quienes la habitan."</p>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi-card" data-scroll-reveal>
+          <div class="kpi-icon"><svg width="28" height="28" fill="none" stroke="#1B5E3B" stroke-width="1.8" viewBox="0 0 24 24"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg></div>
+          <div class="kpi-val" data-count="40">0</div><div class="kpi-sym">%</div>
+          <div class="kpi-lbl">Reducción promedio de morosidad en el primer año de gestión</div>
+        </div>
+        <div class="kpi-card kpi-featured" data-scroll-reveal>
+          <div class="kpi-icon"><svg width="28" height="28" fill="none" stroke="#C9A96E" stroke-width="1.8" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+          <div class="kpi-val kpi-val-lg" data-count="200">0</div><div class="kpi-sym kpi-sym-lg">+</div>
+          <div class="kpi-lbl">Viviendas actualmente en administración con K'eni</div>
+        </div>
+        <div class="kpi-card" data-scroll-reveal>
+          <div class="kpi-icon"><svg width="28" height="28" fill="none" stroke="#1B5E3B" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+          <div class="kpi-val" data-count="24">0</div><div class="kpi-sym">h</div>
+          <div class="kpi-lbl">Tiempo máximo de respuesta a reportes de incidencias</div>
+        </div>
+        <div class="kpi-card" data-scroll-reveal>
+          <div class="kpi-icon"><svg width="28" height="28" fill="none" stroke="#1B5E3B" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div>
+          <div class="kpi-val" data-count="95">0</div><div class="kpi-sym">%</div>
+          <div class="kpi-lbl">Índice de cobro mensual mantenido en comunidades gestionadas</div>
+        </div>
+      </div>
+
+      <!-- Casos narrativos -->
+      <div class="casos-grid mt-14">
+        <div class="caso-card" data-scroll-reveal>
+          <div class="caso-img">
+            <img src="https://images.pexels.com/photos/7821702/pexels-photo-7821702.jpeg?auto=compress&cs=tinysrgb&w=600&h=260&fit=crop" alt="Recuperación de cartera" loading="lazy" />
+          </div>
+          <div class="caso-content">
+            <div class="caso-tag">Caso de Gestión</div>
+            <h4 class="caso-title">Recuperación de cartera vencida</h4>
+            <p class="caso-body">Comunidad con más del 60% de morosidad al inicio de la administración. En 8 meses, mediante un programa de cobranza escalonado y comunicación directa, se redujo a menos del 20%, permitiendo cubrir los gastos operativos del inmueble sin recursos adicionales.</p>
+            <div class="caso-meta">Resultado: –40 puntos de morosidad · 8 meses</div>
+          </div>
+        </div>
+        <div class="caso-card" data-scroll-reveal>
+          <div class="caso-img">
+            <img src="https://images.pexels.com/photos/3760529/pexels-photo-3760529.jpeg?auto=compress&cs=tinysrgb&w=600&h=260&fit=crop" alt="Normalización operativa" loading="lazy" />
+          </div>
+          <div class="caso-content">
+            <div class="caso-tag">Caso de Gestión</div>
+            <h4 class="caso-title">Normalización operativa tras cambio de administración</h4>
+            <p class="caso-body">Condominio sin documentación clara, personal sin contrato y proveedores sin respaldo. En 90 días se ordenó el archivo documental, se formalizó al personal y se licitaron los servicios principales, generando un ahorro del 18% sobre el presupuesto anterior.</p>
+            <div class="caso-meta">Resultado: –18% en costos operativos · 90 días</div>
+          </div>
+        </div>
+        <div class="caso-card" data-scroll-reveal>
+          <div class="caso-img">
+            <img src="https://images.pexels.com/photos/257636/pexels-photo-257636.jpeg?auto=compress&cs=tinysrgb&w=600&h=260&fit=crop" alt="Mantenimiento preventivo" loading="lazy" />
+          </div>
+          <div class="caso-content">
+            <div class="caso-tag">Caso de Gestión</div>
+            <h4 class="caso-title">Mantenimiento preventivo planificado</h4>
+            <p class="caso-body">Desarrollo habitacional con historial de fallas eléctricas recurrentes. Se implementó un programa de revisión semestral que eliminó los cortes de luz en áreas comunes durante un año completo, evitando costos de emergencia 3 veces mayores.</p>
+            <div class="caso-meta">Resultado: 0 fallas en 12 meses · Ahorro en emergencias</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       INDICADORES DE GESTIÓN
+  ============================================================ -->
+  <section class="section-dark py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-14" data-scroll-reveal>
+        <div class="s-tag-dark">Transparencia en acción</div>
+        <h2 class="s-title-light">Los indicadores que usamos<br/><span class="text-green-400">para medir nuestra gestión</span></h2>
+        <p class="s-sub-light">En K'eni no gestionamos con intuición. Cada comunidad cuenta con indicadores clave que permiten evaluar el desempeño en tiempo real.</p>
+      </div>
+
+      <div class="indicators-grid">
+        <div class="ind-card" data-scroll-reveal>
+          <div class="ind-icon"><svg width="22" height="22" fill="none" stroke="#4CAF7D" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg></div>
+          <h4 class="ind-title">Índice de Morosidad</h4>
+          <p class="ind-desc">Porcentaje de cuotas no pagadas respecto al total facturado. Meta: mantenerlo por debajo del 15% mensual.</p>
+        </div>
+        <div class="ind-card" data-scroll-reveal>
+          <div class="ind-icon"><svg width="22" height="22" fill="none" stroke="#4CAF7D" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+          <h4 class="ind-title">Tiempo de Respuesta</h4>
+          <p class="ind-desc">Horas promedio entre el reporte de una incidencia y su atención. Meta: menos de 24 horas en el 90% de los casos.</p>
+        </div>
+        <div class="ind-card" data-scroll-reveal>
+          <div class="ind-icon"><svg width="22" height="22" fill="none" stroke="#4CAF7D" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg></div>
+          <h4 class="ind-title">Ejecución Presupuestal</h4>
+          <p class="ind-desc">Porcentaje de gasto ejecutado vs. presupuestado. Refleja la disciplina financiera de la administración.</p>
+        </div>
+        <div class="ind-card" data-scroll-reveal>
+          <div class="ind-icon"><svg width="22" height="22" fill="none" stroke="#4CAF7D" stroke-width="2" viewBox="0 0 24 24"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+          <h4 class="ind-title">Órdenes de Mantenimiento</h4>
+          <p class="ind-desc">Número de trabajos ejecutados vs. programados. Mide el cumplimiento del plan de mantenimiento preventivo.</p>
+        </div>
+        <div class="ind-card" data-scroll-reveal>
+          <div class="ind-icon"><svg width="22" height="22" fill="none" stroke="#4CAF7D" stroke-width="2" viewBox="0 0 24 24"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg></div>
+          <h4 class="ind-title">Satisfacción de Residentes</h4>
+          <p class="ind-desc">Evaluación trimestral de la percepción de los residentes sobre los servicios y la atención recibida.</p>
+        </div>
+        <div class="ind-card" data-scroll-reveal>
+          <div class="ind-icon"><svg width="22" height="22" fill="none" stroke="#4CAF7D" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+          <h4 class="ind-title">Fondo de Reserva</h4>
+          <p class="ind-desc">Nivel de capitalización del fondo destinado a mantenimiento mayor. Garantía de sostenibilidad financiera.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BIBLIOTECA DE RECURSOS
+  ============================================================ -->
+  <section class="section-light py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-14" data-scroll-reveal>
+        <div class="s-tag">Para comités de vigilancia</div>
+        <h2 class="s-title">Recursos gratuitos para<br/><span class="text-green-600">administrar mejor</span></h2>
+        <p class="s-sub">Compartimos conocimiento porque creemos que las comunidades bien informadas toman mejores decisiones — y eso nos hace mejores administradores.</p>
+      </div>
+
+      <div class="recursos-grid">
+        <div class="recurso-card" data-scroll-reveal>
+          <div class="rc-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <div class="rc-tag">Guía</div>
+          <h4 class="rc-title">Cómo elaborar el presupuesto anual de un condominio</h4>
+          <p class="rc-desc">Pasos prácticos para proyectar ingresos, gastos fijos y variables, y constituir el fondo de reserva adecuado.</p>
+          <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20quisiera%20solicitar%20la%20gu%C3%ADa%20de%20presupuesto%20anual." target="_blank" rel="noopener" class="rc-link">Solicitar guía →</a>
+        </div>
+        <div class="recurso-card" data-scroll-reveal>
+          <div class="rc-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <div class="rc-tag">Formato</div>
+          <h4 class="rc-title">Formato de acta de asamblea y seguimiento de acuerdos</h4>
+          <p class="rc-desc">Plantilla profesional para documentar asambleas, registrar acuerdos y dar seguimiento a compromisos.</p>
+          <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20quisiera%20solicitar%20el%20formato%20de%20acta%20de%20asamblea." target="_blank" rel="noopener" class="rc-link">Solicitar formato →</a>
+        </div>
+        <div class="recurso-card" data-scroll-reveal>
+          <div class="rc-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          </div>
+          <div class="rc-tag">Artículo</div>
+          <h4 class="rc-title">5 señales de que tu condominio necesita una auditoría administrativa</h4>
+          <p class="rc-desc">Indicadores claros que revelan fallas en la gestión actual y cómo abordarlas antes de que se conviertan en problemas mayores.</p>
+          <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20las%20se%C3%B1ales%20de%20que%20mi%20condominio%20necesita%20una%20auditor%C3%ADa." target="_blank" rel="noopener" class="rc-link">Leer artículo →</a>
+        </div>
+        <div class="recurso-card" data-scroll-reveal>
+          <div class="rc-icon">
+            <svg width="26" height="26" fill="none" stroke="#1B5E3B" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <div class="rc-tag">Checklist</div>
+          <h4 class="rc-title">Lista de verificación para cambio de administración</h4>
+          <p class="rc-desc">Todo lo que debes revisar, recibir y documentar cuando cambia la empresa que administra tu condominio.</p>
+          <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20quisiera%20solicitar%20el%20checklist%20para%20cambio%20de%20administraci%C3%B3n." target="_blank" rel="noopener" class="rc-link">Solicitar checklist →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACTO
+  ============================================================ -->
+  <section id="contacto" class="section-dark py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-14" data-scroll-reveal>
+        <div class="s-tag-dark">Siguiente paso</div>
+        <h2 class="s-title-light">Solicita una propuesta<br/><span class="text-green-400">para tu comunidad</span></h2>
+        <p class="s-sub-light">El diagnóstico es gratuito y sin compromiso. Nos reunimos, analizamos tu situación y te presentamos una propuesta adaptada a las necesidades reales de tu condominio.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+
+        <div class="form-wrap" data-scroll-reveal>
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <div class="fg"><label class="flabel">Nombre completo *</label><input type="text" class="finput" placeholder="Tu nombre" required /></div>
+              <div class="fg"><label class="flabel">Teléfono *</label><input type="tel" class="finput" placeholder="+52 (55) 0000-0000" required /></div>
+            </div>
+            <div class="fg"><label class="flabel">Correo electrónico *</label><input type="email" class="finput" placeholder="tu@correo.com" required /></div>
+            <div class="form-row">
+              <div class="fg"><label class="flabel">Nombre del Condominio</label><input type="text" class="finput" placeholder="Nombre del desarrollo" /></div>
+              <div class="fg"><label class="flabel">Número de viviendas</label><input type="number" class="finput" placeholder="Ej. 80" min="1" /></div>
+            </div>
+            <div class="fg"><label class="flabel">Servicio de interés</label>
+              <select class="finput">
+                <option value="">Selecciona una opción</option>
+                <option>Administración Integral</option>
+                <option>Administración Financiera</option>
+                <option>Mantenimiento General</option>
+                <option>Conserjería</option>
+                <option>Jardinería</option>
+                <option>Albercas y Amenidades</option>
+                <option>Servicio completo</option>
+              </select>
+            </div>
+            <div class="fg"><label class="flabel">Mensaje</label><textarea class="finput" rows="4" placeholder="Cuéntanos brevemente la situación de tu comunidad..."></textarea></div>
+            <button type="submit" class="btn-form-submit">
+              Enviar Solicitud
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <div data-scroll-reveal>
+          <div class="contact-cards">
+            <a href="https://wa.me/5215614299587" target="_blank" class="ccard ccard-wa">
+              <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <div><span class="cc-lbl">WhatsApp directo</span><span class="cc-val">+52 1 56 1429 9587</span></div>
+            </a>
+            <a href="mailto:alan.hdz.olvera@gmail.com" class="ccard">
+              <svg width="24" height="24" fill="none" stroke="#2E8B57" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <div><span class="cc-lbl">Correo electrónico</span><span class="cc-val">alan.hdz.olvera@gmail.com</span></div>
+            </a>
+            <div class="ccard">
+              <svg width="24" height="24" fill="none" stroke="#2E8B57" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <div><span class="cc-lbl">Horario de atención</span><span class="cc-val">Lunes a Viernes · 8:00 – 18:00 h</span></div>
+            </div>
+          </div>
+
+          <!-- CTA secundario -->
+          <div class="cta-aside">
+            <h4 class="cta-aside-title">¿Eres comité de vigilancia?</h4>
+            <p class="cta-aside-body">Solicita acceso gratuito a nuestra biblioteca de recursos: formatos, guías y artículos para gestionar mejor tu comunidad.</p>
+            <a href="https://wa.me/5215614299587?text=Hola%20K'eni%2C%20me%20interesa%20acceder%20a%20los%20recursos%20gratuitos%20para%20comit%C3%A9s%20de%20vigilancia." target="_blank" rel="noopener" class="btn-outline mt-4 inline-block">Acceder a recursos gratuitos</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-3 gap-12">
+        <div>
+          <div class="flex items-center gap-3 mb-5">
+            <img src="imagenes/logo.png" alt="K'eni Logo" width="40" height="40" style="object-fit:contain;filter:brightness(0) invert(1);" />
+            <div>
+              <span class="block text-white font-display font-bold tracking-widest text-sm">K'ENI</span>
+              <span class="block text-gold-400 text-xs tracking-widest" style="font-size:9px">ADMINISTRACIONES INTEGRALES</span>
+            </div>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed max-w-xs">Administraciones Integrales K'eni S.A.S. de C.V. — Gestión profesional de condominios y desarrollos habitacionales.</p>
+          <div class="footer-services mt-5">
+            <span>Administración Integral</span><span>Mantenimiento</span><span>Conserjería</span><span>Jardinería</span><span>Albercas</span><span>Recursos Humanos</span>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-h">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#metodologia">Metodología</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-h">Contacto</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="13" height="13" fill="#2BBFA0" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <a href="https://wa.me/5215614299587">+52 1 56 1429 9587</a>
+            </li>
+            <li>
+              <svg width="13" height="13" fill="none" stroke="#2BBFA0" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <a href="mailto:alan.hdz.olvera@gmail.com">alan.hdz.olvera@gmail.com</a>
+            </li>
+            <li>
+              <svg width="13" height="13" fill="none" stroke="#2BBFA0" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>Ciudad de México, México</span>
+            </li>
+          </ul>
+
+          <!-- Redes Sociales — brief requiere esta sección -->
+          <div class="footer-social-wrap">
+            <h5 class="footer-social-title">Síguenos</h5>
+            <div class="footer-social-links">
+              <!-- Facebook -->
+              <a href="#" class="footer-social-btn" aria-label="Facebook" target="_blank" rel="noopener">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <!-- Instagram -->
+              <a href="#" class="footer-social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <!-- LinkedIn -->
+              <a href="#" class="footer-social-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+        <p class="text-gray-500 text-sm">© 2024 Administraciones Integrales K'eni S.A.S. de C.V. Todos los derechos reservados.</p>
+        <p class="text-gray-600 text-xs">Gestión Profesional de Condominios · México</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
